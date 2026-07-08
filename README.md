@@ -70,12 +70,9 @@ Customer Analysis
 The Power BI dashboard provides an interactive view of retail business performance.
 
 Dashboard Features
-Executive Sales Dashboard
-Product Performance Dashboard
-Regional Sales Dashboard
-Monthly Sales Trend Analysis
-Customer Insights
-Payment Method Analysis
+Sales Performance analysis Dashboard
+Product Performance analysis Dashboard
+Profit & Regional analysis Dashboard
 
 Interactive Filters
 Region
