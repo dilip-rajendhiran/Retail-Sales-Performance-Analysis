@@ -1,14 +1,17 @@
 📊 Retail Sales Performance Analysis using SQL and Power BI
 
 📌 Project Overview
+
 The Retail Sales Performance Analysis project focuses on analyzing retail sales data to evaluate business performance and identify key sales trends. The project demonstrates an end-to-end data analytics workflow by using SQL for data cleaning, preprocessing, and analysis, and Power BI for creating interactive dashboards and visual reports. The objective is to transform raw sales data into meaningful insights that support data-driven business decisions.
 
 🎯 Business Problem
+
 Retail businesses generate large volumes of sales data every day, making it difficult to monitor performance and identify growth opportunities. Without proper analysis, organizations may struggle to understand customer purchasing behavior, product performance, regional sales trends,and profitability.
 
 This project addresses these challenges by analyzing retail sales data and presenting key business insights through an interactive Power BI dashboard.
 
 🎯 Project Objectives
+
 Clean and preprocess raw retail sales data using SQL.
 Improve data quality by removing duplicates, handling missing values, and standardizing data.
 Analyze sales performance across products, categories, regions, and payment methods.
@@ -33,6 +36,7 @@ City-	Customer location
 State-	Customer state, etc.
 
 🛠️ Tools & Technologies
+
 Tool	:Purpose
 MySQL	:Data Cleaning & Analysis
 Power :BI	Dashboard Development
@@ -40,6 +44,7 @@ DAX	  :KPI Calculations
 Git & GitHub:	Version Control
 
 🗄️ SQL Workflow
+
 Step 1 – Database Creation
 Created Retail Sales Database
 Imported CSV dataset into MySQL
