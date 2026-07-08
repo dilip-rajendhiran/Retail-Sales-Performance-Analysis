@@ -1,4 +1,5 @@
 📊 Retail Sales Performance Analysis using SQL and Power BI
+
 📌 Project Overview
 The Retail Sales Performance Analysis project focuses on analyzing retail sales data to evaluate business performance and identify key sales trends. The project demonstrates an end-to-end data analytics workflow by using SQL for data cleaning, preprocessing, and analysis, and Power BI for creating interactive dashboards and visual reports. The objective is to transform raw sales data into meaningful insights that support data-driven business decisions.
 
